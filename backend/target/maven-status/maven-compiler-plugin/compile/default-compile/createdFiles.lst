@@ -1,0 +1,5 @@
+com\healthcare\chatbot\model\ChatRequest.class
+com\healthcare\chatbot\controller\ChatbotController.class
+com\healthcare\chatbot\service\ChatbotService.class
+com\healthcare\chatbot\Application.class
+com\healthcare\chatbot\model\ChatResponse.class

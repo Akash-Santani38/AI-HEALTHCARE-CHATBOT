@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chat-container {
+    width: 800px;
+    padding: 10px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+    .bot-message {
+    display: flex;
+    align-items: center;  /* Aligns items in a row */
+    white-space: normal;  /* Prevents text from wrapping */
+    font-size: 16px;
+ }
+
+.chatbot-icon {
+    width: 40px; /* Adjust icon size */
+    height: 40px;
+    margin-right: 8px; /* Space between icon and text */
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 20px;
+    color: #010101;
+}
+
+#chatbox {
+    max-height: 600px;
+    overflow-y: auto;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Chat Message Styling */
+.chat-message {
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+}
+
+/* Bot messages appear on the left */
+.bot-message {
+    justify-content: flex-start;
+}
+
+/* User messages appear on the right */
+.user-message {
+    justify-content: flex-end;
+}
+
+.message {
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 70%;
+    display: flex;
+    align-items: center;
+    word-wrap: break-word;
+}
+
+/* Bot message styling */
+.bot-message .message {
+    background: #e0f7fa;
+    color: #000;
+    text-align: left;
+}
+
+/* User message styling */
+.user-message .message {
+    background: #d1c4e9;
+    color: #000;
+    text-align: right;
+}
+
+/* Avatar Styling */
+.avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.bot-message .avatar {
+    margin-right: 10px;
+}
+
+.user-message .avatar {
+    margin-left: 10px;
+}
+
+/* Input container */
+.input-container {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+button {
+    margin-left: 5px;
+    padding: 8px 12px;
+    border: none;
+    background: #6200ea;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(7, 144, 189);
+}
+button:active {
+    background: yellowgreen;
+}
